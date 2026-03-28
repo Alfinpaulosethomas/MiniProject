@@ -1,0 +1,130 @@
+.home-wrapper {
+  min-height: 100vh;
+  display: flex;
+  background: #f7f8fc;
+}
+
+.home-left {
+  width: 50%;
+  padding: 54px 56px 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.home-left h1 {
+  max-width: 560px;
+  font-size: 3rem;
+  line-height: 1.08;
+  color: #6d22c4;
+  margin-bottom: 12px;
+  font-weight: 800;
+}
+
+.home-left p {
+  font-size: 0.98rem;
+  color: #66697a;
+  margin-bottom: 30px;
+}
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.login-card {
+  background: #fff;
+  width: 260px;
+  min-height: 160px;
+  border-radius: 22px;
+  padding: 24px 28px;
+  box-shadow: 0 26px 50px rgba(67, 32, 107, 0.08);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(109, 34, 196, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(67, 32, 107, 0.14);
+}
+
+.login-card h2 {
+  color: #6d22c4;
+  margin-bottom: 8px;
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.login-card span {
+  color: #5c6070;
+  font-size: 0.95rem;
+}
+
+.home-right {
+  width: 50%;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.home-right::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 25% 15%, rgba(255, 255, 255, 0.46), transparent 18%),
+    radial-gradient(circle at 70% 50%, rgba(130, 84, 230, 0.52), transparent 30%),
+    linear-gradient(180deg, rgba(23, 16, 43, 0.18), rgba(18, 14, 36, 0.46));
+}
+
+.register-btn {
+  width: fit-content;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #6d22c4;
+  color: white;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.register-btn:hover {
+  background-color: #5d1baa;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1080px) {
+  .home-wrapper {
+    flex-direction: column;
+  }
+
+  .home-left,
+  .home-right {
+    width: 100%;
+  }
+
+  .home-left {
+    padding: 40px 24px;
+  }
+
+  .home-left h1 {
+    font-size: 2.4rem;
+  }
+
+  .login-card {
+    width: 100%;
+    min-height: 140px;
+  }
+
+  .home-right {
+    min-height: 220px;
+  }
+}

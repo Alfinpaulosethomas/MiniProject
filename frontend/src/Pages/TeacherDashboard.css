@@ -1,0 +1,159 @@
+.teacher-dashboard-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background: #edf0f5;
+}
+
+.teacher-sidebar {
+  width: 260px;
+  background: #1d1d1f;
+  color: #fff;
+  padding: 28px 18px;
+}
+
+.teacher-logo {
+  margin: 0 0 28px;
+  color: #8f63ff;
+  font-size: 1.65rem;
+  font-weight: 800;
+}
+
+.teacher-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.teacher-menu li {
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+  font-size: 0.95rem;
+}
+
+.teacher-menu li:hover {
+  background: rgba(143, 99, 255, 0.16);
+}
+
+.teacher-menu li.active {
+  background: #6b4da0;
+}
+
+.teacher-logout-menu {
+  margin-top: 28px;
+  background: #ef3733;
+  text-align: center;
+}
+
+.teacher-content {
+  flex: 1;
+  padding: 30px 36px;
+}
+
+.teacher-header h1 {
+  margin: 0;
+  font-size: 2.7rem;
+  line-height: 1.08;
+  font-weight: 800;
+}
+
+.teacher-header p {
+  margin: 8px 0 20px;
+  color: #676b78;
+  font-size: 0.94rem;
+}
+
+.section-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 24px 44px rgba(35, 34, 53, 0.08);
+  padding: 22px 24px;
+}
+
+.section-card h2 {
+  margin: 0 0 12px;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.feedback-list {
+  display: grid;
+  gap: 10px;
+}
+
+.feedback-item {
+  border: 1px solid #e9edf5;
+  border-radius: 14px;
+  padding: 12px 14px;
+  background: #f9fbff;
+}
+
+.feedback-item p {
+  margin: 0;
+  color: #1d2230;
+}
+
+.feedback-item span {
+  display: inline-block;
+  margin-top: 6px;
+  color: #666d7c;
+  font-size: 0.78rem;
+}
+
+.complaints-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.complaints-table th,
+.complaints-table td {
+  border-bottom: 1px solid #e7ebf2;
+  text-align: left;
+  padding: 10px 8px;
+}
+
+.complaints-table th {
+  background: #f7f9fd;
+  font-size: 0.85rem;
+}
+
+.teacher-error {
+  color: #d93025;
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px 20px;
+  box-shadow: 0 24px 44px rgba(35, 34, 53, 0.08);
+}
+
+.forward-select {
+  padding: 8px 10px;
+  border: 1px solid #d9deea;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 0.84rem;
+}
+
+@media (max-width: 1100px) {
+  .teacher-dashboard-wrapper {
+    flex-direction: column;
+  }
+
+  .teacher-sidebar {
+    width: 100%;
+    padding: 28px 20px;
+  }
+
+  .teacher-content {
+    padding: 24px 16px;
+  }
+
+  .teacher-header h1 {
+    font-size: 2.1rem;
+  }
+
+  .section-card {
+    padding: 18px 14px;
+  }
+}
